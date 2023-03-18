@@ -10,6 +10,13 @@ This software enables OpenXR apps developed with [XR_VARJO_quad_views](https://r
 
 DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
 
+##### Table of Contents
+
+[Setup](#setup)
+[Configuration](#configuration)
+[Troubleshooting](#troubleshooting)
+[Special thanks](#special-thanks)
+
 # Setup
 
 ## Prerequisites
@@ -42,7 +49,7 @@ Run the installer and follow the instructions to complete the installation.
 
 You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Varjo-Foveated' from there.
 
-# Configuration file
+# Configuration
 
 ## Before you start
 
