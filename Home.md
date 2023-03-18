@@ -54,7 +54,7 @@ With no application started, you can see the _requested_ resolutions in Varjo Ba
 
 ![image](https://user-images.githubusercontent.com/69611560/226135543-091a8934-d22a-4565-a7d1-1d9eea96a2d2.png)
 
-Upon starting your application in quad views mode, the resolutions displayed in Varjo Base will not reflect the _effective_ resolution. You may also use the log file (see further down) to confirm.
+Upon starting your application in quad views mode, the resolutions displayed in Varjo Base will now reflect the _effective_ resolution. You may also use the log file (see further down) to confirm.
 
 ## Locations
 
