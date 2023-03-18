@@ -8,7 +8,7 @@
 
 In order of look-up:
 
-1) `%LocalAppData%\Varjo-Foveated/settings.cfg` (you must create this folder and the file yourself, or copy from the fallback path below)
+1) `%LocalAppData%\Varjo-Foveated\settings.cfg` (you must create this folder and the file yourself, or copy from the fallback path below)
 
 2) `%ProgramFiles%\OpenXR-Varjo-Foveated\settings.cfg`
 
