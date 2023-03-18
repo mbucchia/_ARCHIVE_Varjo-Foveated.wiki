@@ -12,10 +12,10 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 ##### Table of Contents
 
-[Setup](#setup)
-[Configuration](#configuration)
-[Troubleshooting](#troubleshooting)
-[Special thanks](#special-thanks)
+1. [Setup](#setup)
+1. [Configuration](#configuration)
+1. [Troubleshooting](#troubleshooting)
+1. [Special thanks](#special-thanks)
 
 # Setup
 
