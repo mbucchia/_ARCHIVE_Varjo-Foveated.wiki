@@ -24,6 +24,8 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 ## Download & installation
 
+**Quick download link:** [Varjo-Foveated-0.1.0.msi](https://github.com/mbucchia/Varjo-Foveated/releases/download/0.1.0/Varjo-Foveated-0.1.0.msi)
+
 Download the latest version from the [Releases page](https://github.com/mbucchia/Varjo-Foveated/releases). Find the installer program under **Assets**, file `OpenXR-Varjo-Foveated.msi`.
 
 Run the installer and follow the instructions to complete the installation.
