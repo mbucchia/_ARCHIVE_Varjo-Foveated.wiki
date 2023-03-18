@@ -14,7 +14,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 ## Prerequisites
 
-- This software only works with Varjo headers (Aero and VR-3 were tested, XR-3 probably works as well).
+- This software only works with Varjo headsets (Aero and VR-3 were tested, XR-3 probably works as well).
 
 - You must use the Varjo OpenXR support (enabled from Varjo Base, under the System tab). SteamVR OpenXR is not supported, due to its lack of quad views support.
 
