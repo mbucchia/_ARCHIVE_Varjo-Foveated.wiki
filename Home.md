@@ -28,7 +28,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - DCS World OpenBeta has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded mode**.
 
-- In the DCS World settings, you must disable 'VR' -> 'Bloom effects' as they produced poor visuals when using foveated rendering.
+- In the DCS World settings, you must disable 'VR' -> 'Bloom effect' as they produced poor visuals when using foveated rendering.
 
 ## Download & installation
 
