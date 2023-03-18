@@ -18,7 +18,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - You must use the Varjo OpenXR support (enabled from Varjo Base, under the System tab). SteamVR OpenXR is not supported, due to its lack of quad views support.
 
-- Varjo quad views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.eve' or disable it for the whole system.
+- Varjo quad views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
 
 - If you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper) to disable the Varjo quad views capability, you will need to remove that.
 
@@ -111,15 +111,15 @@ Trying to locate configuration file at 'C:\Users\mbucchia\AppData\Local\Varjo-Fo
 A recap of where your config is loaded from, and which values are being picked up.
 
 ```
-Peripheral resolution: 1096x940 (multiplier: 0.500)
-Focus resolution 3600x3600 (multiplier: 3.000)
+Peripheral resolution: 2192x1880 (multiplier: 1.000)
+Focus resolution 2192x1880 (multiplier: 1.000)
 ```
 
 These are the resolutions you are **requesting**. The game is free to use them... or ignore them. DCS seems to accept any value.
 
 ```
-Creating swapchain with resolution: 1096x940
-Creating swapchain with resolution: 3600x3600
+Creating swapchain with resolution: 2192x1880
+Creating swapchain with resolution: 2192x1880
 ```
 
 These are the resolutions you are actually getting. With DCS, this normally matches the values you have requested above.
