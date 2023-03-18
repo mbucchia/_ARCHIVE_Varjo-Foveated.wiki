@@ -1,5 +1,3 @@
-Welcome to the Varjo-Foveated wiki!
-
 # Prerequisites
 
 - Varjo Quad Views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first.
