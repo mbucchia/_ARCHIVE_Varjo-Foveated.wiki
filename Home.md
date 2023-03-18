@@ -34,6 +34,28 @@ You can use 'Add or remove programs' (available from the Start Menu) and uninsta
 
 # Configuration file
 
+## Before you start
+
+**The default configuration should be sufficient for most users.** You probably do not need to modify the configuration file.
+
+If you intend to play with the configuration, here is where to start:
+
+1) **Read https://varjo.com/use-center/get-to-know-your-headset/getting-the-perfect-image-quality/ in order to understand how the Varjo displays work.**
+
+2) Then, read it again! It's a lot of information to absorb.
+
+3) Read carefully the instructions below.
+
+4) Then, read them again! My English is great, and it should be a treat to read :)
+
+It is important to understand that the resolution settings in the configuration file are multipliers for the resolution configured in Varjo Base. Changing the settings in Varjo Base will alter the final resolutions used by the application.
+
+With no application started, you can see the _requested_ resolutions in Varjo Base:
+
+![image](https://user-images.githubusercontent.com/69611560/226135543-091a8934-d22a-4565-a7d1-1d9eea96a2d2.png)
+
+Upon starting your application in quad views mode, the resolutions displayed in Varjo Base will not reflect the _effective_ resolution. You may also use the log file (see further down) to confirm.
+
 ## Locations
 
 In order of look-up:
