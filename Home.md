@@ -75,10 +75,10 @@ turbo_mode=1
 no_eye_tracking=0
 ```
 
-- `peripheral_multiplier` is the resolution multiplier for the peripheral region. This is a decimal number. It is a multipler of **dimensions** not number of pixels. For example, if the resolution configured in Varjo Base is 2000x1500, a multiplier of 2 will give 4000x3000 (each dimension multiplied by 2).
-- `focus_multiplier` is the resolution multiplier for the focus (fovea) region. This is a decimal number. It is a multipler of **dimensions** not number of pixels.
-- `no_eye_tracking` is a value 0 or 1, where 1 disables the use of the eye tracker.
+- `peripheral_multiplier` is the resolution multiplier for the peripheral region. This is a decimal number, with as many digits of precision as you wish. It is a multipler of **dimensions**, not number of pixels. For example, if the resolution configured in Varjo Base is 2000x1500, a multiplier of 2 will give 4000x3000 (each dimension multiplied by 2).
+- `focus_multiplier` is the resolution multiplier for the focus (fovea) region. This is a decimal number, with as many digits of precision as you wish. It is a multipler of **dimensions**, not number of pixels.
 - `turbo_mode` is a value 0 or 1, where 1 enables [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/).
+- `no_eye_tracking` is a value 0 or 1, where 1 disables the use of the eye tracker.
 
 # Troubleshooting
 
