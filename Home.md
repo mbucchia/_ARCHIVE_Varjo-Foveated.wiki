@@ -1,6 +1,34 @@
-# Prerequisites
+# Varjo Foveated
 
-- Varjo Quad Views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first.
+In layperson's terms:
+
+This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Varjo headset in Digital Combat Simulation (DCS) World when using the latest OpenBeta with native OpenXR support. It works with both the single-threaded and multi-threaded mode of the game.
+
+In technical terms:
+
+This software enables OpenXR apps developed with [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) support to use [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) without code changes.
+
+DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
+
+# Setup
+
+## Prerequisites
+
+- This software only works with Varjo headers (Aero and VR-3 were tested, XR-3 probably works as well).
+
+- You must use the Varjo OpenXR support (enabled from Varjo Base, under the System tab). SteamVR OpenXR is not supported, due to its lack of quad views support.
+
+- Varjo Quad Views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.eve' or disable it for the whole system.
+
+## Download & installation
+
+Download the latest version from the [Releases page](https://github.com/mbucchia/Varjo-Foveated/releases). Find the installer program under **Assets**, file `OpenXR-Varjo-Foveated.msi`.
+
+Run the installer and follow the instructions to complete the installation.
+
+## Removal
+
+You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Varjo-Foveated' from there.
 
 # Configuration file
 
@@ -69,3 +97,14 @@ Creating swapchain with resolution: 3600x3600
 ```
 
 These are the resolutions you are actually getting. With DCS, this normally matches the values you have requested above.
+
+# Special thanks
+
+Thanks to Varjo for providing me with an Aero for development.
+
+Thanks to my beta testers for helping throughout development and release (in alphabetical order):
+
+- MastahFR
+- Micah Frisby
+- Morphine
+- Spite
