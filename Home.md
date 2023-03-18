@@ -112,14 +112,14 @@ A recap of where your config is loaded from, and which values are being picked u
 
 ```
 Peripheral resolution: 2192x1880 (multiplier: 1.000)
-Focus resolution 2192x1880 (multiplier: 1.000)
+Focus resolution 1200x1200 (multiplier: 1.000)
 ```
 
 These are the resolutions you are **requesting**. The game is free to use them... or ignore them. DCS seems to accept any value.
 
 ```
 Creating swapchain with resolution: 2192x1880
-Creating swapchain with resolution: 2192x1880
+Creating swapchain with resolution: 1200x1200
 ```
 
 These are the resolutions you are actually getting. With DCS, this normally matches the values you have requested above.
