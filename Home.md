@@ -2,7 +2,7 @@
 
 In layperson's terms:
 
-This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Varjo headset in Digital Combat Simulation (DCS) World when using the latest OpenBeta with native OpenXR support. It works with both the single-threaded and multi-threaded mode of the game.
+This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Varjo headset in Digital Combat Simulation (DCS) World when using the latest OpenBeta with native OpenXR support.
 
 In technical terms:
 
@@ -21,6 +21,12 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 - Varjo quad views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
 
 - If you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper) to disable the Varjo quad views capability, you will need to remove that.
+
+### DCS World
+
+- DCS World only supports OpenXR and Varjo quad views in the OpenBeta, **you must use the OpenBeta**. The stable version does not support it.
+
+- DCS World OpenBeta has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded mode**.
 
 ## Download & installation
 
