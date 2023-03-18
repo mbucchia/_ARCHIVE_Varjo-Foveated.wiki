@@ -71,8 +71,8 @@ First file that is found is used!
 ```
 peripheral_multiplier=1
 focus_multiplier=1
-no_eye_tracking=0
 turbo_mode=1
+no_eye_tracking=0
 ```
 
 - `peripheral_multiplier` is the resolution multiplier for the peripheral region. This is a decimal number. It is a multipler of **dimensions** not number of pixels. For example, if the resolution configured in Varjo Base is 2000x1500, a multiplier of 2 will give 4000x3000 (each dimension multiplied by 2).
