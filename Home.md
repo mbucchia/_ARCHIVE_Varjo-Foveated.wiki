@@ -18,7 +18,9 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - You must use the Varjo OpenXR support (enabled from Varjo Base, under the System tab). SteamVR OpenXR is not supported, due to its lack of quad views support.
 
-- Varjo Quad Views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.eve' or disable it for the whole system.
+- Varjo quad views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.eve' or disable it for the whole system.
+
+- If you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper) to disable the Varjo quad views capability, you will need to remove that.
 
 ## Download & installation
 
@@ -56,9 +58,9 @@ turbo_mode=1
 - `no_eye_tracking` is a value 0 or 1, where 1 disables the use of the eye tracker.
 - `turbo_mode` is a value 0 or 1, where 1 enables [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/).
 
-# Log file
+# Troubleshooting
 
-**Location:** `%LocalAppData%\Varjo-Foveated\varjo-foveated.log`
+**Location of the log file:** `%LocalAppData%\Varjo-Foveated\varjo-foveated.log`
 
 Things you want to look for:
 
@@ -67,6 +69,8 @@ Requested extension: XR_VARJO_quad_views
 ```
 
 This means your application is indeed requesting the use of Varjo quad views, which makes Foveated Rendering possible.
+
+**If you are not seeing this, then your application does not support Varjo quad views, or perhaps you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper) to disable that capability.**
 
 ```
 supportsFoveatedRendering = 1
