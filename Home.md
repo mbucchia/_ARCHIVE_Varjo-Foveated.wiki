@@ -29,7 +29,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - Varjo quad views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
 
-- If you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper) to disable the Varjo quad views capability, you will need to remove that.
+- If you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper/releases/tag/0.0.1) to disable the Varjo quad views capability, you will need to remove that by following the removal instructions on the page linked.
 
 ### DCS World
 
