@@ -111,7 +111,7 @@ Requested extension: XR_VARJO_quad_views
 
 This means your application is indeed requesting the use of Varjo quad views, which makes Foveated Rendering possible.
 
-**If you are not seeing this, then your application does not support Varjo quad views, or perhaps you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper) to disable that capability.**
+**If you are not seeing this, then your application does not support Varjo quad views, or perhaps you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper/releases/tag/0.0.1) to disable the Varjo quad views capability. You will need to remove that by following the removal instructions on the page linked to re-enable quad views.**
 
 ```
 supportsFoveatedRendering = 1
