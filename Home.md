@@ -23,7 +23,9 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - This software only works with Varjo headsets (Aero, VR-3 and XR-3 were tested).
 
-- You must use the Varjo OpenXR support (enabled from Varjo Base, under the System tab). SteamVR OpenXR is not supported, due to its lack of quad views support.
+- You must use the Varjo OpenXR support (enabled from Varjo Base, under the 'System' tab). SteamVR OpenXR is not supported, due to its lack of quad views support.
+
+- Make sure that in Varjo Base you have enabled calibration under 'Headset' -> 'Foveated rendering' and performed calibration of your eye tracker.
 
 - Varjo quad views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
 
