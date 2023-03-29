@@ -115,7 +115,9 @@ This means your application is indeed requesting the use of Varjo quad views, wh
 supportsFoveatedRendering = 1
 ```
 
-This means you eye tracker is properly configured.
+This means your eye tracker is properly configured.
+
+**If you are not seeing this, then make sure in Varjo Base that you have enabled calibration under 'Headset' -> 'Foveated rendering'.**
 
 ```
 Trying to locate configuration file at 'C:\Users\mbucchia\AppData\Local\Varjo-Foveated\settings.cfg'...
