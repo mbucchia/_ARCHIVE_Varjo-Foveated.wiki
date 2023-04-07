@@ -39,6 +39,10 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
+- You may watch [Str\]\[kerTV](https://www.youtube.com/@StrIIker-TV)'s tutorial video for a visual walkthrough:
+
+  [![Watch the video](https://img.youtube.com/vi/dslXmXo4rUU/hqdefault.jpg)](https://youtu.be/dslXmXo4rUU)
+
 ## Download & installation
 
 **Quick download link:** [Varjo-Foveated-0.1.0.msi](https://github.com/mbucchia/Varjo-Foveated/releases/download/0.1.0/Varjo-Foveated-0.1.0.msi)
