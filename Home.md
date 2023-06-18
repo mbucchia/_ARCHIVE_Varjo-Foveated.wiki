@@ -4,9 +4,13 @@ In layperson's terms:
 
 This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Varjo headset in Digital Combat Simulation (DCS) World when using OpenXR.
 
+If you are using a Quest Pro headset, do not use this software, but instead use [Meta-Foveated](https://github.com/mbucchia/Meta-Foveated/wiki).
+
 In technical terms:
 
-This software enables OpenXR apps developed with [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) support to use [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) without code changes.
+This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) support to use [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) without code changes.
+
+Read more about it: [What is Quad Views rendering?](https://github.com/mbucchia/Meta-Foveated/wiki/What-is-Quad-Views-rendering%3F).
 
 DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
 
