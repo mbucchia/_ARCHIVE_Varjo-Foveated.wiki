@@ -4,7 +4,7 @@ In layperson's terms:
 
 This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Varjo headset in Digital Combat Simulation (DCS) World when using OpenXR.
 
-If you are using a Quest Pro headset, do not use this software, but instead use [Meta-Foveated](https://github.com/mbucchia/Meta-Foveated/wiki).
+If you are using a Quest Pro or Pimax Crystal headset, do not use this software, but instead use [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki).
 
 In technical terms:
 
@@ -26,13 +26,14 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 ## Prerequisites
 
-- This software only works with Varjo headsets (Aero, VR-3 and XR-3 were tested).
+- This software only works with Varjo headsets (Aero, VR-3 and XR-3 were tested). For other headsets, check out [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki).
 
 - You must use the Varjo OpenXR support (enabled from Varjo Base, under the 'System' tab). SteamVR OpenXR is not supported, due to its lack of quad views support.
 
 - Make sure that in Varjo Base you have enabled calibration under 'Headset' -> 'Foveated rendering' and performed calibration of your eye tracker.
 
 - Varjo quad views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
+  - If you must use OpenXR Toolkit, check out [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki) as an alternative that completely replaces Varjo's implementation of foveated rendering.
 
 - If you previously used [OpenXR-InstanceExtensionsWrapper](https://github.com/mbucchia/OpenXR-InstanceExtensionsWrapper/releases/tag/0.0.1) to disable the Varjo quad views capability, you will need to remove that by following the removal instructions on the page linked.
 
@@ -49,6 +50,8 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
   [![Watch the video](https://img.youtube.com/vi/dslXmXo4rUU/hqdefault.jpg)](https://youtu.be/dslXmXo4rUU)
 
 ## Download & installation
+
+**PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU**
 
 **Quick download link:** [Varjo-Foveated-0.2.0.msi](https://github.com/mbucchia/Varjo-Foveated/releases/download/0.2.0/Varjo-Foveated-0.2.0.msi)
 
