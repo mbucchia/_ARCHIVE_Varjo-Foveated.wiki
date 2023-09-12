@@ -39,7 +39,17 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 ### DCS World
 
-- DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded mode**.
+- DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded (MT) mode**.
+
+  - If you are using DCS OpenBeta, create a shortcut to the `dcs.exe` file under the `bim-mt` folder where DCS is installed.
+
+  ![image](https://github.com/mbucchia/Varjo-Foveated/assets/69611560/7b57551d-c4b0-44cf-87c1-65b7ec83589b)
+
+  - If you are using DCS Steam Edition - running the executable from the `bin-mt` folder **does not work**, instead you must go to DCS World 'Properties' in Steam, then under 'General', make sure 'Launch options' is set to 'Play MT Preview'. You must then run the game from within your Steam library.
+
+  ![image](https://github.com/mbucchia/Varjo-Foveated/assets/69611560/40cf9d48-d23a-4451-bf92-928bf670ece4)
+
+- Contrary to popular beliefs, you do not need the `--force_OpenXR` launch parameter when using DCS MT.
 
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
