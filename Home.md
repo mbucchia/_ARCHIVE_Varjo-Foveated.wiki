@@ -53,8 +53,6 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
-- A bug in DCS World causes bothersome visual glitches when using NVG. You may use [Tacca's NVG mod](https://www.digitalcombatsimulator.com/en/files/3321955/) for a more usable experience.
-
 - You may watch [Str\]\[kerTV](https://www.youtube.com/@StrIIker-TV)'s tutorial video for a visual walkthrough:
 
   [![Watch the video](https://img.youtube.com/vi/dslXmXo4rUU/hqdefault.jpg)](https://youtu.be/dslXmXo4rUU)
