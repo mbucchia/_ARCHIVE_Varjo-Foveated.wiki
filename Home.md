@@ -43,11 +43,11 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
   - If you are using DCS OpenBeta, create a shortcut to the `dcs.exe` file under the `bim-mt` folder where DCS is installed.
 
-  ![image](https://github.com/mbucchia/Varjo-Foveated/assets/69611560/7b57551d-c4b0-44cf-87c1-65b7ec83589b)
+  ![image](https://user-images.githubusercontent.com/69611560/267234248-7b57551d-c4b0-44cf-87c1-65b7ec83589b.png)
 
   - If you are using DCS Steam Edition - running the executable from the `bin-mt` folder **does not work**, instead you must go to DCS World 'Properties' in Steam, then under 'General', make sure 'Launch options' is set to 'Play MT Preview'. You must then run the game from within your Steam library.
 
-  ![image](https://github.com/mbucchia/Varjo-Foveated/assets/69611560/40cf9d48-d23a-4451-bf92-928bf670ece4)
+  ![image](https://user-images.githubusercontent.com/69611560/267234355-40cf9d48-d23a-4451-bf92-928bf670ece4.png)
 
 - Contrary to popular beliefs, you do not need the `--force_OpenXR` launch parameter when using DCS MT.
 
