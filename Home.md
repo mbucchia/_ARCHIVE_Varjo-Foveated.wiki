@@ -1,3 +1,5 @@
+# UPDATE JULY 2024: AS OF VARJO BASE 4.3, THERE ARE NOW SETTINGS DIRECTLY IN VARJO BASE THAT ALLOW YOU TO ACHIEVE THE SAME EFFECT AS THIS SOFTWARE PREVIOUSLY DID. IT IS RECOMMENDED THAT YOU USE THESE NEW SETTINGS INSTEAD OF USING VARJO-FOVEATED. PLEASE SEE THE [BLOG POST FROM VARJO](https://varjo.com/vr-lab/make-the-best-out-of-your-varjo-experience-update-on-varjo-quad-view-eye-tracked-foveation-and-varjo-base-settings/). LOOK FOR THE `ForceFoveatedRendering` KEYWORD SPECIFICALLY.
+
 # Varjo Foveated
 
 In layperson's terms:
